@@ -9,12 +9,12 @@
 
 To gain access to the lab server, follow these steps:
 
-**Request Access**: Contact Tarun to request access to the server.
+- **Request Access**: Contact Tarun to request access to the server.
 
-**SSH Login**: Once you receive your username, you can SSH into the server. If you're unfamiliar with SSH, refer to this [SSH tutorial](https://github.com/kodekloudhub/linux-basics-course/blob/master/docs/06-Security-and-File-Permissions/06-SSH-and-SCP.md).
+- **SSH Login**: Once you receive your username, you can SSH into the server. If you're unfamiliar with SSH, refer to this [SSH tutorial](https://github.com/kodekloudhub/linux-basics-course/blob/master/docs/06-Security-and-File-Permissions/06-SSH-and-SCP.md).
 For a password-less login, store your public key on the server and add the server login to your SSH config file.
 
-**Proxy Access**: 
+- **Proxy Access**: 
 The server is behind the IITD proxy. You can find the proxy login script (courtesy CSC) in the ```/public``` directory. Modify this script as needed. If you have suggestions for improving the script, feel free to discuss them with the team.
 
 ## Running Jupyter Notebooks
