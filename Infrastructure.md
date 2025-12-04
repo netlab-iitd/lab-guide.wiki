@@ -1,7 +1,10 @@
 #  Lab Server and Computing Resources
 
 ## Available Resources
-* A dedicated server is available for storing and working with large datasets
+* We have two dedicated servers:
+  - DNS name: tejas.cse.iitd.ac.in
+  - DNS name: prithvi.cse.iitd.ac.in (also has a GPU)
+
 * You can also use [baadalvm](https://baadal.iitd.ac.in/baadal) if you need a virtual machine. For heavy ML workloads, use the [HPC cluster](https://supercomputing.iitd.ac.in/)
 
 
